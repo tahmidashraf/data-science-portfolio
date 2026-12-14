@@ -39,7 +39,7 @@
   // ------------------------------------------------ typed roles
   (() => {
     const el = document.getElementById("role"), roles = ["data scientist", "machine learning engineer", "AI engineer", "research engineer"];
-    if (K.reduced) return;
+    if (!el || K.reduced) return;
     let r = 0, i = roles[0].length, del = true, wait = 60;
     setInterval(() => {
       if (wait-- > 0) return;
