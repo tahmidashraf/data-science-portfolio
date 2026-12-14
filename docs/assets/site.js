@@ -51,14 +51,14 @@
 
   // ------------------------------------------------ projects with live mini-animations
   const P = [
-    { t: "AirCast", cat: "forecasting", tag: "Time-series forecasting", url: "https://tahmidashraf.github.io/air-quality-forecast/", code: "https://github.com/tahmidashraf/air-quality-forecast",
-      d: "Next-day PM2.5 forecasts for 12 Beijing monitoring stations, tested on a held-out year and on stations left out of training.",
+    { t: "AirCast", cat: "forecasting", tag: "Time-series forecasting", tool: ["Forecast Studio", "https://tahmidashraf.github.io/air-quality-forecast/tool/"], url: "https://tahmidashraf.github.io/air-quality-forecast/", code: "https://github.com/tahmidashraf/air-quality-forecast",
+      d: "Next-day PM2.5 forecasts for 12 Beijing stations, tested on a held-out year and on unseen stations. Its free Forecast Studio backtests Chronos-Bolt and LightGBM on any time series you upload.",
       m: [["17%", "lower error than persistence"], ["79%", "unhealthy days caught"]], s: ["XGBoost", "pandas", "time-based validation", "permutation importance"], fx: "wind" },
-    { t: "CallWise", cat: "business", tag: "Campaign targeting", url: "https://tahmidashraf.github.io/bank-campaign-targeting/", code: "https://github.com/tahmidashraf/bank-campaign-targeting",
-      d: "Ranks 41,188 real bank customers by likelihood to subscribe. Tested on future calls, where the simpler model beat the benchmark winner after a market shift.",
+    { t: "CallWise", cat: "business", tag: "Campaign targeting", tool: ["Model Auditor", "https://tahmidashraf.github.io/bank-campaign-targeting/tool/"], url: "https://tahmidashraf.github.io/bank-campaign-targeting/", code: "https://github.com/tahmidashraf/bank-campaign-targeting",
+      d: "Ranks 41,188 real bank customers by likelihood to subscribe, tested on future calls after a market shift. Its free Model Auditor checks any classifier for calibration, leakage, profit and drift.",
       m: [["54%", "subscribers reached calling 30%"], ["0.748", "AUROC on future calls"]], s: ["logistic regression", "XGBoost", "SHAP", "profit curves"], fx: "stream" },
-    { t: "ShopLens", cat: "business", tag: "Customer analytics", url: "https://tahmidashraf.github.io/customer-segmentation-clv/", code: "https://github.com/tahmidashraf/customer-segmentation-clv",
-      d: "A year of real online-retail transactions turned into retention cohorts, customer segments, churn risk and lifetime value, tested on a later date.",
+    { t: "ShopLens", cat: "business", tag: "Customer analytics", tool: ["Customer Analytics", "https://tahmidashraf.github.io/customer-segmentation-clv/tool/"], url: "https://tahmidashraf.github.io/customer-segmentation-clv/", code: "https://github.com/tahmidashraf/customer-segmentation-clv",
+      d: "A year of real retail transactions turned into cohorts, segments, churn risk and lifetime value. Its free Customer Analytics tool runs BG/NBD, HDBSCAN and LightGBM on your own transactions.",
       m: [["74.6%", "of revenue from the top 20% of customers"], ["0.743", "churn AUROC on a later date"]], s: ["pandas", "k-means", "logistic regression", "cohort analysis"], fx: "orbit" },
     { t: "CrossSite MedVision", cat: "health", tag: "Medical imaging", url: "https://tahmidashraf.github.io/crosssite-medvision/", code: "https://github.com/tahmidashraf/crosssite-medvision",
       d: "Tests dermoscopy and chest X-ray models on clinics they never saw. Runs fully in the browser with explanation maps and PDF reports.",
@@ -73,7 +73,7 @@
     const el = document.createElement("article"); el.className = "proj rv" + (i % 3 ? " d" + (i % 3) : ""); el.dataset.cat = p.cat;
     el.innerHTML = `<div class="thumb"><canvas></canvas><span class="tag">${p.tag}</span></div><div class="body"><h3>${p.t}</h3><p>${p.d}</p>
       <div class="metric">${p.m.map(([a, b]) => `<span><b>${a}</b>${b}</span>`).join("")}</div><div class="stack">${p.s.map(x => `<span>${x}</span>`).join("")}</div>
-      <div class="links"><a class="live" href="${p.url}">Live demo ↗</a><a href="${p.code}">Code</a></div></div>`;
+      <div class="links"><a class="live" href="${p.url}">Live demo ↗</a>${p.tool ? `<a class="tool" href="${p.tool[1]}">Use on your data</a>` : ""}<a href="${p.code}">Code</a></div></div>`;
     grid.appendChild(el); p.el = el;
     // 3D tilt
     el.addEventListener("pointermove", e => { if (K.reduced) return; const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; el.style.transform = `perspective(900px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) translateY(-4px)`; });
