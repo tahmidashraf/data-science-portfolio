@@ -69,3 +69,24 @@
 .contactlinks{display:flex;flex-wrap:wrap;gap:10px}
 
 @media (max-width:900px){.hero .scrollcue{display:none}}
+
+/* education */
+.edu-badge{display:inline-flex;align-items:center;gap:8px;margin:-4px 0 18px;padding:8px 14px;border-radius:12px;font-size:14px;font-weight:600;color:var(--ink);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .2s}
+.edu-badge:hover{transform:translateY(-2px);text-decoration:none;border-color:var(--acc)}
+.edu-feature{position:relative;display:grid;grid-template-columns:1.5fr 1fr;gap:26px;padding:30px;border-radius:24px;background:linear-gradient(var(--card),var(--card)) padding-box,conic-gradient(from var(--ang,0deg),var(--acc),var(--acc2),#f59e0b,var(--acc)) border-box;border:2px solid transparent;box-shadow:0 30px 60px -30px rgba(124,58,237,.45);animation:edurot 8s linear infinite}
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes edurot{to{--ang:360deg}}
+@media (max-width:860px){.edu-feature{grid-template-columns:1fr;padding:22px}}
+.edu-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.edu-years{font:600 13px var(--mono);color:var(--mute)}
+.edu-feature h3{font-size:clamp(24px,3vw,32px);margin:12px 0 4px;letter-spacing:-.01em}
+.edu-school{font-weight:600;color:var(--acc);margin-bottom:14px}
+.edu-thesis{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--ink2);font-size:15px}
+.edu-thesis span{display:block;font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--acc2);margin-bottom:4px}
+.edu-sup{margin-top:12px;font-size:14px;color:var(--mute)}
+.edu-side{display:grid;gap:12px;align-content:start}
+.edu-stat{display:flex;align-items:baseline;gap:12px;padding:12px 16px;border-radius:14px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 10%,var(--card)),color-mix(in srgb,var(--acc2) 10%,var(--card)))}
+.edu-stat b{font:800 30px var(--font);background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;min-width:48px}
+.edu-stat span{color:var(--ink2);font-size:14px}
+.edu-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.edu-tags span{font:500 12px var(--mono);padding:4px 9px;border-radius:8px;background:var(--bg2);border:1px solid var(--line);color:var(--ink2)}
+.edu-bsc{margin-top:18px}.edu-bsc h3{margin:10px 0 4px}.edu-bsc .edu-school{margin-bottom:6px}
