@@ -8,6 +8,7 @@ This is a single-page portfolio of live data science and machine learning projec
 |---|---|---|---|
 | AirCast | Next-day PM2.5 forecasting for 12 stations, tested on a held-out year and on stations left out of training | [site](https://tahmidashraf.github.io/air-quality-forecast/) | [repo](https://github.com/tahmidashraf/air-quality-forecast) |
 | CallWise | Bank campaign targeting tested on future calls, with a profit simulator | [site](https://tahmidashraf.github.io/bank-campaign-targeting/) | [repo](https://github.com/tahmidashraf/bank-campaign-targeting) |
+| ShopLens | Customer segments, churn and lifetime value from real retail data, tested on a later date | [site](https://tahmidashraf.github.io/customer-segmentation-clv/) | [repo](https://github.com/tahmidashraf/customer-segmentation-clv) |
 | CrossSite MedVision | Medical image models tested on clinics they never saw | [site](https://tahmidashraf.github.io/crosssite-medvision/) | [repo](https://github.com/tahmidashraf/crosssite-medvision) |
 | SANE Studio | Removing subject-level biomarkers from EEG recordings | [site](https://tahmidashraf.github.io/sane-studio/studio.html) | [repo](https://github.com/tahmidashraf/sane-studio) |
 
