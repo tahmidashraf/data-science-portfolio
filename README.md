@@ -1,8 +1,8 @@
-# Data science portfolio: Md Tahmid Ashraf Chowdhury
+# Machine learning, AI and data science portfolio: Md Tahmid Ashraf Chowdhury
 
-**Live site:** https://tahmidashraf.github.io/data-science-portfolio/
+**Live site:** https://tahmidashraf.github.io/portfolio/
 
-This is a single-page portfolio of live data science and machine learning projects. Each project goes from raw public data to a deployed, interactive site with public code:
+This is a single-page portfolio of live machine learning, AI and data science projects. Each project goes from raw public data to a deployed, interactive site with public code:
 
 | Project | What it shows | Live | Code |
 |---|---|---|---|
